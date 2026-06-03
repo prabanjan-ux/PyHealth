@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyhealth"
+version = "0.1.0"
+description = "Python Dependency Health Analyzer"
+readme = "README.md"
+requires-python = ">=3.9"
+
+authors = [
+  {name = "Prabanjan R", email = "prabanjanyadhav@gmail.com"}
+]
+
+license = "MIT"
+
+keywords = [
+    "python",
+    "dependency",
+    "security",
+    "audit",
+    "vulnerability",
+    "github"
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+dependencies = [
+    "requests>=2.31.0",
+    "rich>=10.0.0",
+    "packaging>=23.0"
+]
+
+[project.scripts]
+pyhealth = "pyhealth.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/prabanjan-ux/pyhealth"
+Issues = "https://github.com/prabanjan-ux/pyhealth/issues"
