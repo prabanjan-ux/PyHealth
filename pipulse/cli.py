@@ -1,21 +1,21 @@
 import argparse
 
-from pyhealth.scanner import scan
-from pyhealth.html_reporter import generate_html
-from pyhealth.json_reporter import generate_json
+from pipulse.scanner import scan
+from pipulse.html_reporter import generate_html
+from pipulse.json_reporter import generate_json
 
 
 def main():
 
     parser = argparse.ArgumentParser(
-        prog="pyhealth",
+        prog="pipulse",
         description="Python Dependency Health Analyzer"
     )
 
     parser.add_argument(
         "--version",
         action="version",
-        version="PyHealth 0.1.0"
+        version="PiPulse 0.1.0"
     )
 
     parser.add_argument(

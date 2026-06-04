@@ -1,9 +1,9 @@
-# 🔍 PyHealth
+# 🔍 PiPulse
 
 **Python Dependency Health Analyzer** — scan your `requirements.txt` and get a full health report on every package: vulnerabilities, version status, GitHub activity, and an overall health score.
 
 ```bash
-pyhealth scan requirements.txt
+pipulse scan requirements.txt
 ```
 
 ---
@@ -22,7 +22,7 @@ pyhealth scan requirements.txt
 ## Installation
 
 ```bash
-pip install pyhealth
+pip install pipulse
 ```
 
 Requires Python 3.9+
@@ -34,32 +34,32 @@ Requires Python 3.9+
 ### Terminal output
 
 ```bash
-pyhealth scan requirements.txt
+pipulse scan requirements.txt
 ```
 
 ### Generate HTML report
 
 ```bash
-pyhealth scan requirements.txt --html
+pipulse scan requirements.txt --html
 # saves to report.html
 
-pyhealth scan requirements.txt --html my_report.html
+pipulse scan requirements.txt --html my_report.html
 # saves to custom filename
 ```
 
 ### Generate JSON report
 
 ```bash
-pyhealth scan requirements.txt --json
+pipulse scan requirements.txt --json
 # saves to report.json
 
-pyhealth scan requirements.txt --json audit.json
+pipulse scan requirements.txt --json audit.json
 ```
 
 ### Both at once
 
 ```bash
-pyhealth scan requirements.txt --html --json
+pipulse scan requirements.txt --html --json
 ```
 
 ---
@@ -67,7 +67,7 @@ pyhealth scan requirements.txt --html --json
 ## Example Output
 
 ```
-                         PyHealth Report
+                           PiPulse Report
 ┌──────────┬─────────┬────────┬────────────┬───────┬───────┬──────────┬────────┐
 │ Package  │ Current │ Latest │ Status     │ Vulns │ Stars │ Activity │ Health │
 ├──────────┼─────────┼────────┼────────────┼───────┼───────┼──────────┼────────┤
@@ -76,7 +76,7 @@ pyhealth scan requirements.txt --html --json
 │ pyjwt    │ 1.7.1   │ 2.8.0  │ Outdated   │ 3     │ 5k    │ ACTIVE   │ 55     │
 └──────────┴─────────┴────────┴────────────┴───────┴───────┴──────────┴────────┘
 
-Project PyHealth Score: 75/100
+Project PiPulse Score: 75/100
 ```
 
 ---

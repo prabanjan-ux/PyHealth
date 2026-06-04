@@ -5,7 +5,7 @@ from rich.table import Table
 def display_results(results):
     console = Console()
 
-    table = Table(title="PyHealth Report", show_lines=True)
+    table = Table(title="PiPulse Report", show_lines=True)
 
     table.add_column("Package", style="cyan")
     table.add_column("Current Version", style="yellow")
@@ -44,5 +44,5 @@ def display_results(results):
 
     console.print()
     console.print(
-        f"[bold cyan]Project PyHealth Score:[/bold cyan] {project_score}/100"
+        f"[bold cyan]Project Health Score:[/bold cyan] {project_score}/100"
     )

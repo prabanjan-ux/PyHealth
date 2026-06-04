@@ -1,4 +1,4 @@
-from pyhealth.scanner import scan
+from pipulse.scanner import scan
 
 __version__ = "0.1.0"
 

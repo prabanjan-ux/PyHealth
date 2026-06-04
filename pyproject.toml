@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pyhealth"
+name = "pipulse"
 version = "0.1.0"
 description = "Python Dependency Health Analyzer"
 readme = "README.md"
@@ -13,7 +13,7 @@ authors = [
   {name = "Prabanjan R", email = "prabanjanyadhav@gmail.com"}
 ]
 
-license = "MIT"
+license = {file = "LICENSE"}
 
 keywords = [
     "python",
@@ -27,7 +27,6 @@ keywords = [
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
@@ -44,8 +43,8 @@ dependencies = [
 ]
 
 [project.scripts]
-pyhealth = "pyhealth.cli:main"
+pipulse = "pipulse.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/prabanjan-ux/pyhealth"
-Issues = "https://github.com/prabanjan-ux/pyhealth/issues"
+Homepage = "https://github.com/prabanjan-ux/pipulse"
+Issues = "https://github.com/prabanjan-ux/pipulse/issues"

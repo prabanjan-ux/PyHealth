@@ -1,16 +1,16 @@
 from rich.progress import track
 
-from pyhealth.parser import parse_requirements
-from pyhealth.pypi_client import get_package_info
-from pyhealth.version_checker import get_status
-from pyhealth.osv_client import get_vulnerabilities
-from pyhealth.github_client import (
+from pipulse.parser import parse_requirements
+from pipulse.pypi_client import get_package_info
+from pipulse.version_checker import get_status
+from pipulse.osv_client import get_vulnerabilities
+from pipulse.github_client import (
     parse_github_url,
     get_repository_info
 )
-from pyhealth.activity import get_activity_status
-from pyhealth.health_score import calculate_health_score
-from pyhealth.reporter import display_results
+from pipulse.activity import get_activity_status
+from pipulse.health_score import calculate_health_score
+from pipulse.reporter import display_results
 
 
 def scan(file_path, display=False):
